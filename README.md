@@ -3,8 +3,8 @@
 API local que verifica, de tempos em tempos, se um endereço HTTP responde.
 
 **Status:** em desenvolvimento, para eu aprender.  
-**Quem faz:** Yohan Vallier, iniciante. O código foi escrito com o Cursor.  
-**Cliente:** nenhum. Ninguém usa isto em produção. É exploração, fora das duas frentes principais do meu estudo (planilha e automação Python do dia a dia).
+**Quem faz:** Yohan Vallier, desenvolvedor full stack iniciante (front-end e back-end). O código foi escrito com o Cursor.  
+**Cliente:** nenhum. Ninguém usa isto em produção. É exploração: fica nas bordas do full stack, enquanto minhas frentes principais do momento são planilha e automação Python do dia a dia.
 
 ## O que o código faz
 
@@ -98,7 +98,7 @@ O programa tenta barrar alvo em rede privada, limita porta e segue poucos redire
 | [DataForge](https://github.com/YohanVallier/DataForge) | Frente principal: praticar limpeza, ETL e um modelo simples |
 | [BeaconOps](https://github.com/YohanVallier/BeaconOps) | Este repositório. Exploração |
 | [Fábrica n8n de dados](https://github.com/YohanVallier/n8n-multi-agent-software-factory-data-science) | Exploração. O JSON publicado não executa |
-| [Fábrica n8n full stack](https://github.com/YohanVallier/n8n-multi-agent-fullstack-factory) | Exploração fora do foco. O JSON publicado não executa |
+| [Fábrica n8n full stack](https://github.com/YohanVallier/n8n-multi-agent-fullstack-factory) | Desenho de fluxo multiagente full stack. O JSON publicado não executa |
 | [VALLIERFLUX](https://github.com/YohanVallier/VALLIERFLUX) | Site de estudo |
 | [freelance_hunter](https://github.com/YohanVallier/freelance_hunter) | Ferramenta pessoal: guardar só o que eu declarar |
 | [linux-terminal-vim-setup](https://github.com/YohanVallier/linux-terminal-vim-setup) | Ambiente de terminal para estudar no Ubuntu |
